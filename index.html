@@ -127,7 +127,7 @@ a:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}
 (function(){
 var d=document;d.body.classList.add('js');
 var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var els=d.querySelectorAll('section h2,.stack>*,.tcc,footer');
+var els=d.querySelectorAll('section h2,.stack>*,.tcc');
 [].forEach.call(els,function(e){
   if(!rm){e.classList.add('rv');}
   var i=[].indexOf.call(e.parentNode.children,e);
