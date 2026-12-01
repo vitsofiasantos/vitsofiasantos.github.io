@@ -146,8 +146,8 @@ function mv(ev){var r=h.getBoundingClientRect();h.style.setProperty('--tx',(ev.c
 function rs(){h.classList.remove('spot');h.style.setProperty('--tx','0px');h.style.setProperty('--ty','0px');}
 h.addEventListener('pointermove',mv);
 h.addEventListener('pointerdown',mv);
-h.addEventListener('pointerleave',rs);
-h.addEventListener('pointerup',function(ev){if(ev.pointerType!=='mouse'){rs();}});
+
+
 })();
 </script>
 </body>
